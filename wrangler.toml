@@ -1,0 +1,8 @@
+name = "card-benefit"
+compatibility_date = "2024-03-20"
+pages_build_output_dir = "dist"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "card-benefit-db"
+database_id = "52605b53-7ec4-46fb-ad4e-b115edf74d0f"

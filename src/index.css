@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #aa3bff;
+}
+
+body {
+  background-color: var(--color-bg, #fff);
+  color: var(--color-text, #08060d);
+}
+
+@media (prefers-color-scheme: dark) {
+  body {
+    --color-bg: #16171d;
+    --color-text: #f3f4f6;
+  }
+}
